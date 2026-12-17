@@ -14,6 +14,11 @@
     <Project Path="Tyuiu.KidanovaMA.Sprint5.Task3.V30.Test/Tyuiu.KidanovaMA.Sprint5.Task3.V30.Test.csproj" Id="af7fa274-43d4-451a-8c11-8b7eda6d30a0" />
     <Project Path="Tyuiu.KidanovaMA.Sprint5.Task3.V30/Tyuiu.KidanovaMA.Sprint5.Task3.V30.csproj" Id="8b2b03c4-6d4a-4c88-9568-7b12f6ebad49" />
   </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.KidanovaMA.Sprint5.Task4.V23.Lib/Tyuiu.KidanovaMA.Sprint5.Task4.V23.Lib.csproj" Id="f1e503f9-3f28-4881-a0d7-a1ff03d29fba" />
+    <Project Path="Tyuiu.KidanovaMA.Sprint5.Task4.V23.Test/Tyuiu.KidanovaMA.Sprint5.Task4.V23.Test.csproj" Id="4b993d69-aa85-4f74-9d02-6112a0e4e6fd" />
+    <Project Path="Tyuiu.KidanovaMA.Sprint5.Task4.V23/Tyuiu.KidanovaMA.Sprint5.Task4.V23.csproj" Id="a9595e5c-40c9-466b-a444-e1e71ca07541" />
+  </Folder>
   <Project Path="Tyuiu.KidanovaMA.Sprint5.Task0.V8.Lib/Tyuiu.KidanovaMA.Sprint5.Task0.V8.Lib.csproj" Id="a6cbd3ee-f642-4ab4-a152-29d17e189bd3" />
   <Project Path="Tyuiu.KidanovaMA.Sprint5.Task0.V8.Test/Tyuiu.KidanovaMA.Sprint5.Task0.V8.Test.csproj" Id="6de02335-d0a1-4ccc-8173-a1decaee659b" />
   <Project Path="Tyuiu.KidanovaMA.Sprint5.Task0.V8/Tyuiu.KidanovaMA.Sprint5.Task0.V8.csproj" Id="0cdf9158-9ef1-49e5-bb5b-159fc60d2a52" />
